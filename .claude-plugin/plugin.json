@@ -1,0 +1,21 @@
+{
+  "name": "jabr",
+  "displayName": "Jabr",
+  "version": "1.0.5",
+  "description": "Review your Jabr company’s books in Claude and prepare journal entries and historical corrections for approval in Jabr.",
+  "author": {
+    "name": "Asas Albahth Commercial Limited Company",
+    "url": "https://jabrhq.com/en"
+  },
+  "homepage": "https://jabrhq.com/en",
+  "icon": "./assets/jabr-icon.png",
+  "supportUrl": "https://jabrhq.com/en/contact",
+  "privacyPolicyUrl": "https://jabrhq.com/en/legal/privacy",
+  "termsOfServiceUrl": "https://jabrhq.com/en/legal/terms",
+  "keywords": [
+    "accounting",
+    "reconciliation",
+    "financial-reporting",
+    "saudi-arabia"
+  ]
+}

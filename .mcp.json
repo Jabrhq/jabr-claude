@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jabr": {
+      "type": "http",
+      "url": "https://jabrhq.com/api/mcp/directory"
+    }
+  }
+}
