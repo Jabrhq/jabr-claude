@@ -8,7 +8,7 @@
     "url": "https://jabrhq.com/en"
   },
   "homepage": "https://jabrhq.com/en",
-  "icon": "./assets/jabr-icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://jabrhq.com/en/contact",
   "privacyPolicyUrl": "https://jabrhq.com/en/legal/privacy",
   "termsOfServiceUrl": "https://jabrhq.com/en/legal/terms",
